@@ -5,7 +5,7 @@
 * [How check regex for mail in String](https://github.com/ColeMacGrath/HowToSwift/wiki/How-check-regex-for-mail-in-String)
 * [How to create a QR image From String](https://github.com/ColeMacGrath/HowToSwift/wiki/How-to-create-a-QR-image-From-String)
 ## API utilities
-* [How to Convert string to date](https://github.com/ColeMacGrath/HowToSwift/wiki/How-to-call-an-API)
+* [How to call an API](https://github.com/ColeMacGrath/HowToSwift/wiki/How-to-call-an-API)
 * [How to download and cache Images](https://github.com/ColeMacGrath/HowToSwift/wiki/How-to-download-and-cache-Images)
 ## Support for legacy projects
 * [How to add support for IOS 12 in Xcode 11 projects
