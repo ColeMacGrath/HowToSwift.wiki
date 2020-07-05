@@ -4,25 +4,28 @@
 
 How to swift includes some basics examples to do some recurrent and basics tasks in mobile apps. Keep in mind are basic examples, you can expand, modify or do what you want for specfics tasks.
 
-## 1 - How to call an API
+## How to call an API
 
 How to create some basic API calls with native tools in Swift
 
-## 2 - How to download images / Setting automatically in ImageView and caching
+## How to download images / Setting automatically in ImageView and caching
 
 How to download images with string URL and assign directly to ImageView.
 
 If you're using storyboard set your UIImageView class to CacheImageView, then call loadImage, example of ussage in ViewController, image is loaded in viewDidLoad.
 
-## 3 - How to create some useful IBDesignables views
+## How to create some useful IBDesignables views
 
 How to create some creative and beautiful elements in storyboards such as CardViews, gradients, etc.
 
-## 4 - How to create a custom menu like share sheet
+## How to create a custom menu like share sheet
 
 How to create and simulate interface of share sheet for your own menus extending from UIActivityViewController
 
-## 5 - How to general utilities
+## How to get data from HealthKit
+Use HealthKit for find some useful data such as biological sex, steps in day, workouts and more
+
+## How to general utilities
 
 * How underline UITextField
 * How to remove extra lines when UITableView elements doesn't fit on screen
