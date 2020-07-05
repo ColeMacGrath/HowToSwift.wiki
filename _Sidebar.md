@@ -14,5 +14,7 @@
 * [Remove extra lines of UITableView](https://github.com/ColeMacGrath/HowToSwift/wiki/Remove-extra-lines-of-UITableView)
 ## UICollectionView utilities
 * [How to set a custom layout size for CollectionView](https://github.com/ColeMacGrath/HowToSwift/wiki/How-to-set-a-custom-layout-size-for-CollectionView)
+## HealthKit
+* [How to get basic information](https://github.com/ColeMacGrath/HowToSwift/tree/master/How%20to%20use%20HealthKit)
 ## General utilities
 * [How to underline an UITextField](https://github.com/ColeMacGrath/HowToSwift/wiki/How-to-underline-an-UITextField)
